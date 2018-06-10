@@ -2,63 +2,6 @@
 Все готовые реализации ActionViews вы можете посмотреть [тут](https://github.com/tanchuev/ActionViews-ViewModel/tree/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget).  
 Ниже приводятся инструкции по использованию готовых реализаций ActionViews
 
-### EmptyContentView
-**Код**: [widget.EmptyContentView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/EmptyContentView.kt)  
-**Родитель**: [view.EmptyContentView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**:  
-![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
-**Добавление в layout**:
-```xml
-<com.tanchuev.actionviews.viewmodel.widget.EmptyContentView
-    android:id="@+id/emptyContentView"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_gravity="center"
-    android:gravity="center"
-    android:visibility="gone"
-    app:buttonText="@string/tryAgain"
-    app:icon="@drawable/ic_empty_content"
-    app:text="@string/errorEmptyContent" />
-```
-**Атрибуты View**:
-* Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
-* Установить иконку - `app:icon="@drawable/ic_no_internet"`
-* Установить текст - `app:text="@string/errorNoInternet"`  
-**Особенности**:
-* setButtonClickListener - можно установить действие по нажатию на кнопку:  
-`emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
-
-### NoInternetView
-**Код**: [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
-**Родитель**: [view.NoInternetView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**:  
-![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
-**Добавление в layout**:
-```xml
-<com.tanchuev.actionviews.viewmodel.widget.NoInternetView
-    android:id="@+id/noInternetView"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:layout_gravity="center"
-    android:background="@color/white"
-    android:gravity="center"
-    android:visibility="gone"
-    app:buttonText="@string/tryAgain"
-    app:icon="@drawable/ic_no_internet"
-    app:text="@string/errorNoInternet" />
-```
-**Атрибуты View**:
-* Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
-* Установить иконку - `app:icon="@drawable/ic_no_internet"`
-* Установить текст - `app:text="@string/errorNoInternet"`  
-**Особенности**:
-* setButtonClickListener - можно установить действие по нажатию на кнопку:  
-`noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
-
-### SimplePlaceholderView
-**Описание**: Аналог и родитель EmptyContentView и NoInternetView.  
-**Код**: [widget.SimplePlaceholderView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SimplePlaceholderView.kt)  
-
 ### ProgressBar
 **Код**: [widget.ProgressBar](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ProgressBar.kt)  
 **Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
@@ -93,6 +36,63 @@
 ```
 **Особенности**:
 * По факту является и ContentView и LoadingView одновременно  
+
+### NoInternetView
+**Код**: [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
+**Родитель**: [view.NoInternetView](вставить ссылку на доку с Базовыми типами ActionViews)  
+**Как выглядит**:  
+![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
+**Добавление в layout**:
+```xml
+<com.tanchuev.actionviews.viewmodel.widget.NoInternetView
+    android:id="@+id/noInternetView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="@color/white"
+    android:gravity="center"
+    android:visibility="gone"
+    app:buttonText="@string/tryAgain"
+    app:icon="@drawable/ic_no_internet"
+    app:text="@string/errorNoInternet" />
+```
+**Атрибуты View**:
+* Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
+* Установить иконку - `app:icon="@drawable/ic_no_internet"`
+* Установить текст - `app:text="@string/errorNoInternet"`  
+**Особенности**:
+* setButtonClickListener - можно установить действие по нажатию на кнопку:  
+`noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
+
+### EmptyContentView
+**Код**: [widget.EmptyContentView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/EmptyContentView.kt)  
+**Родитель**: [view.EmptyContentView](вставить ссылку на доку с Базовыми типами ActionViews)  
+**Как выглядит**:  
+![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
+**Добавление в layout**:
+```xml
+<com.tanchuev.actionviews.viewmodel.widget.EmptyContentView
+    android:id="@+id/emptyContentView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:visibility="gone"
+    app:buttonText="@string/tryAgain"
+    app:icon="@drawable/ic_empty_content"
+    app:text="@string/errorEmptyContent" />
+```
+**Атрибуты View**:
+* Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
+* Установить иконку - `app:icon="@drawable/ic_no_internet"`
+* Установить текст - `app:text="@string/errorNoInternet"`  
+**Особенности**:
+* setButtonClickListener - можно установить действие по нажатию на кнопку:  
+`emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
+
+### SimplePlaceholderView
+**Описание**: Аналог и родитель EmptyContentView и NoInternetView.  
+**Код**: [widget.SimplePlaceholderView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SimplePlaceholderView.kt)  
 
 ### ToastView
 **Код**: [widget.ToastView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ToastView.kt)  
