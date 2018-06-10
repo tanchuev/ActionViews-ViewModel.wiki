@@ -7,7 +7,7 @@
 
 ### ProgressBar
 * **Код:** [widget.ProgressBar](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ProgressBar.kt)  
-* **Родитель:** [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Родитель:** [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-ActionViews#toploadingview)  
 * **Как выглядит:** Также, как и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
 * **Добавление в layout:**
 ```xml
@@ -26,7 +26,7 @@
 
 ### SwipeRefreshLayout
 * **Код:** [widget.SwipeRefreshLayout](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SwipeRefreshLayout.kt)  
-* **Родитель:** [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Родитель:** [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-ActionViews#loadingview)  
 * **Как выглядит:** Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
 * **Добавление в layout:**  
 * **Особенности:**
@@ -46,7 +46,7 @@
 
 ### NoInternetView
 * **Код:** [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
-* **Родитель:** [view.NoInternetView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Родитель:** [view.NoInternetView](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-ActionViews#nointernetview)  
 * **Как выглядит:**  
 ![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
 * **Добавление в layout:**
@@ -73,7 +73,7 @@
 
 ### EmptyContentView
 * **Код:** [widget.EmptyContentView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/EmptyContentView.kt)  
-* **Родитель:** [view.EmptyContentView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Родитель:** [view.EmptyContentView](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-ActionViews#emptycontentview)  
 * **Как выглядит:**  
 ![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
 * **Добавление в layout:**
@@ -103,7 +103,7 @@
 
 ### ToastView
 * **Код:** [widget.ToastView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ToastView.kt)  
-* **Родитель:** [view.ErrorView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Родитель:** [view.ErrorView](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-ActionViews#errorview)  
 * **Как выглядит:**  
 ![ToastView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/toast.png)    
 * **Добавление в layout:** не требуется  
