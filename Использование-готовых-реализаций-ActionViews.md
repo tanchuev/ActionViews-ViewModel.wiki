@@ -96,10 +96,10 @@
 
 ### ToastView
 **Код**: [widget.ToastView](вставить ссылку на реализацию класса)  
-**Родитель**: [view.ErrorView](вставить ссылку на доку с Базовыми типами ActionViews)
+**Родитель**: [view.ErrorView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**:  
-![ToastView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/toast.png)  
-**Добавление в layout**: не требуется
+![ToastView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/toast.png)    
+**Добавление в layout**: не требуется  
 **Особенности**:
 * При использовании ActionsActivity/ActionsFragment является реализацией view.ErrorView по умолчанию  
 
