@@ -19,15 +19,15 @@
 
 ## ContentView
 * **Строго заданный id:** `contentView`  
-* **Отображается когда:** Ответственность за показ и скрытие ContentView лежит на других ActionViews  
-* **Скрывается когда:** Ответственность за показ и скрытие ContentView лежит на других ActionViews  
-* **ContentView** - условное обозначение любой [android.view.View](https://developer.android.com/reference/android/view/View), в которой отображаются данные. Это может быть:
+* **Описание:** ContentView - условное обозначение любой [android.view.View](https://developer.android.com/reference/android/view/View), в которой отображаются данные. Это может быть:
   * `RecyclerView`
   * `LinearLayout` 
   * `FrameLayout`
   * `TextView`
   * `ImageView`
   * или любая другая View.
+* **Отображается когда:** Ответственность за показ и скрытие ContentView лежит на других ActionViews  
+* **Скрывается когда:** Ответственность за показ и скрытие ContentView лежит на других ActionViews  
 * **Особенности ContentView:** 
   * ContentView и другие ActionViews, с которыми взаимодействует ContentView, должны находиться на одном и том же уровне:
 ```xml
