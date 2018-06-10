@@ -27,17 +27,21 @@
 **Код**: [widget.SwipeRefreshLayout](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SwipeRefreshLayout.kt)  
 **Родитель**: [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**: Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
-**Добавление в layout**:
+**Добавление в layout**:  
+**Особенности**:
+* Обязан содержать внутри себя другие ActionViews:
 ```xml
 <com.tanchuev.actionviews.viewmodel.widget.SwipeRefreshLayout
         android:id="@+id/loadingView"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
-        <!--child views-->
+        <!--few ActionViews which you need-->
+
+        <SomeContentView android:id="@+id/contentView">
+                <!--your views for show data-->
+        </SomeContentView>
 </com.tanchuev.actionviews.viewmodel.widget.SwipeRefreshLayout>
 ```
-**Особенности**:
-* По факту является и ContentView и LoadingView одновременно  
 
 ### NoInternetView
 **Код**: [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
