@@ -1,8 +1,7 @@
 Все базовые ActionViews находятся [тут](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/view/)
 
 ### ContentView
-**Строго заданный id**: contentView  
-**Описание**:
+* **Строго заданный id**: contentView  
 * **ContentView** - условное обозначение любой [android.view.View](https://developer.android.com/reference/android/view/View), в которой отображаются данные. Это может быть:
   * `RecyclerView`
   * `LinearLayout` 
@@ -46,7 +45,7 @@
 
 * ContentView может содержать внутри себя другие ActionViews только в том случае, если она с ними не взаимодействует. Подробнее об этом [тут](ссылка на гайд с описанием того, как использовать несколько разных ActionViews одинакового типа на одном экране).  
 
-**Видимость**: Видимость ContentView контролируется другими типами ActionViews.
+* **Видимость**: Видимость ContentView контролируется другими типами ActionViews.
 
 ### LoadingView
 **Описание**: Используется для отображения загрузки, при этом видимость ContentView не будет изменена
