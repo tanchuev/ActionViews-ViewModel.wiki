@@ -17,8 +17,6 @@
 Реализацию логик скрытия и показа ActionViews можно посмотреть тут:  
 [ActionViewsExtensions](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/utils/ActionViewsExtensions.kt)
 
-**ДОБАВИТЬ МЕНЮ, Т.К. ПОД КАТ ТУТ ЗАНОСИТЬ НЕЛЬЗЯ**
-
 ## ContentView
 * **Строго заданный id:** `contentView`  
 * **Отображается когда:** Ответственность за показ и скрытие ContentView лежит на других ActionViews  
