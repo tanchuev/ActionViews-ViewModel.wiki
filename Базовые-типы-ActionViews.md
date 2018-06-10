@@ -47,18 +47,21 @@
 * ContentView может содержать внутри себя другие ActionViews только в том случае, если она с ними не взаимодействует. Но при этом с этими ActionViews должна взаимодействовать какая-то другая ContentView. Подробнее об этом [тут](ссылка на гайд с описанием того, как использовать несколько разных ActionViews одинакового типа на одном экране).
 
 ## LoadingView
+* **Строго заданный id**: loadingView  
 * **Описание**: Используется для отображения загрузки, при этом видимость ContentView не будет изменена
 * **Код**: [LoadingView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/view/LoadingView.kt)  
 * **Готовые реализации**:
   * [SwipeRefreshLayout]
 
 ## TopLoadingView
+* **Строго заданный id**: loadingView  
 * **Описание**: Используется для отображения загрузки, в том случае, когда нужно при показе TopLoadingView скрывать ContentView, а при скрытии TopLoadingView показывать ContentView  
 * **Код**: [TopLoadingView]  
 * **Готовые реализации**:
   * [ProgressBar]
 
 ## NoInternetView
+* **Строго заданный id**: noInternetView  
 * **Описание**: Используется для отображения отсутствия соединения с сетью  
 * **Код**: [NoInternetView] 
 * **Особенности**:
@@ -68,6 +71,7 @@
   * [NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D1%85-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B9-ActionViews#nointernetview)
 
 ## EmptyContentView
+* **Строго заданный id**: emptyContentView  
 * **Описание**: Используется для отображения отсутствия данных  
 * **Код**: [EmptyContentView]  
 * **Особенности**:
