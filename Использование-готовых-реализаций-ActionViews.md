@@ -23,7 +23,7 @@
 **Атрибуты View**:
 * Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
 * Установить иконку - `app:icon="@drawable/ic_no_internet"`
-* Установить текст - `app:text="@string/errorNoInternet"`
+* Установить текст - `app:text="@string/errorNoInternet"`  
 **Особенности**:
 * setButtonClickListener - можно установить действие по нажатию на кнопку:  
 `emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
@@ -50,7 +50,7 @@
 **Атрибуты View**:
 * Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
 * Установить иконку - `app:icon="@drawable/ic_no_internet"`
-* Установить текст - `app:text="@string/errorNoInternet"`
+* Установить текст - `app:text="@string/errorNoInternet"`  
 **Особенности**:
 * setButtonClickListener - можно установить действие по нажатию на кнопку:  
 `noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
@@ -61,7 +61,7 @@
 
 ### ProgressBar
 **Код**: [widget.ProgressBar](вставить ссылку на реализацию класса)  
-**Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)
+**Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**: Также, как и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
 **Добавление в layout**:
 ```
@@ -80,7 +80,7 @@
 
 ## SwipeRefreshLayout
 **Код**: [widget.SwipeRefreshLayout](вставить ссылку на реализацию класса)  
-**Родитель**: [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)
+**Родитель**: [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**: Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
 **Добавление в layout**:
 ```
