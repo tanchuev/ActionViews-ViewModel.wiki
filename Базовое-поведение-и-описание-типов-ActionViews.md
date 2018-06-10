@@ -1,6 +1,6 @@
 ## Содержание
 * [Типы ActionViews](#Типы-ActionViews)
-* [Базовое поведение ActionViews](#Базовое-поведение-ActionViews)
+* [Базовое поведение ActionViews](Базовое-поведение-и-описание-типов-ActionViews#Базовое-поведение-ActionViews)
 * [ContentView]
 * [LoadingViewTitle]
 * [TopLoadingView]
