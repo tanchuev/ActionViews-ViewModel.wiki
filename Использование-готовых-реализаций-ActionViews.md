@@ -60,7 +60,7 @@
 ### ProgressBar
 **Код**: [widget.ProgressBar](вставить ссылку на реализацию класса)  
 **Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)
-**Как выглядит**: Также, как и android.widget.ProgressBar
+**Как выглядит**: Также, как и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
 **Добавление в layout**:
 ```
 <com.tanchuev.actionviews.viewmodel.widget.ProgressBar
@@ -76,24 +76,29 @@
 **Атрибуты View**:
 * Установить цвет progress bar - `app:progressColor="@color/black"`
 
-## SwipeRefreshLayout**Код**: [widget.ProgressBar](вставить ссылку на реализацию класса)  
-**Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)
-**Как выглядит**: Также, как и android.widget.ProgressBar
+## SwipeRefreshLayout
+**Код**: [widget.SwipeRefreshLayout](вставить ссылку на реализацию класса)  
+**Родитель**: [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)
+**Как выглядит**: Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
 **Добавление в layout**:
 ```
-<com.tanchuev.actionviews.viewmodel.widget.ProgressBar
+<com.tanchuev.actionviews.viewmodel.widget.SwipeRefreshLayout
         android:id="@+id/loadingView"
-        style="?android:attr/progressBarStyleHorizontal"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:indeterminate="true"
-        android:visibility="gone"
-        app:progressColor="@color/black"
-        tools:visibility="visible" />
+        android:layout_height="match_parent">
+        <!--child views-->
+</com.tanchuev.actionviews.viewmodel.widget.SwipeRefreshLayout>
 ```
-**Атрибуты View**:
-* Установить цвет progress bar - `app:progressColor="@color/black"`
+**Особенности**:
+* По факту является и ContentView и LoadingView одновременно  
+
 ### ToastView
+**Код**: [widget.ToastView](вставить ссылку на реализацию класса)  
+**Родитель**: [view.ErrorView](вставить ссылку на доку с Базовыми типами ActionViews)
+**Как выглядит**: ![ToastView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/toast.png)  
+**Добавление в layout**: не требуется
+**Особенности**:
+* При использовании ActionsActivity/ActionsFragment является реализацией view.ErrorView по умолчанию  
 
 ## Создание своей реализации ActionView
 **Вставить ссылку**
