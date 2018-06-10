@@ -167,7 +167,7 @@ setVisibility(View.VISIBLE, contentView)
 
 ## ErrorView
 * **Строго заданный id:** отсутствует, так как ErrorView не добавляется в layout   
-* **Описание:** Используется для отображения ошибок, которые не была отображены в NoInternetView или EmptyContentView. Если в NoInternetView или EmptyContentView была отображена ошибка, то в ErrorView она отображена не будет.  
+* **Описание:** Используется для отображения ошибок, которые не были отображены в NoInternetView или EmptyContentView. Если в NoInternetView или EmptyContentView была отображена ошибка, то в ErrorView она отображена не будет.  
 * **Код:** [ErrorView]  
 * **Отображается когда:** Произошла любая ошибка, которая не была отображена в NoInternetView или EmptyContentView. Если в NoInternetView или EmptyContentView была отображена ошибка, то в ErrorView она отображена не будет.  
 * **Скрывается когда:** Никогда. Ответственность за скрытие ErrorView на себя берет реализация ErrorView.  
