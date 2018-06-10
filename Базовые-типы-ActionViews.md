@@ -1,4 +1,4 @@
-Описание всех базовых ActionViews
+Все базовые ActionViews лежат [тут](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/view/)
 
 ### LoadingView
 **Описание**: Используется для отображения загрузки  
@@ -38,7 +38,7 @@
 
 ### ErrorView
 **Описание**: Аналог и родитель EmptyContentView и NoInternetView.  
-**Код**: [TopLoadingView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/view/TopLoadingView.kt)  
+**Код**: [ErrorView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/view/ErrorView.kt)  
 **Готовые реализации**:
 * ещё
 * ещё
