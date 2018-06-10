@@ -1,14 +1,14 @@
 ## Содержание
-* [Типы ActionViews]
+* [Типы ActionViews](#ActionViewsTypes)
 * [Базовое поведение ActionViews]
 * [ContentView]
-* [LoadingView]
+* [LoadingViewTitle]
 * [TopLoadingView]
 * [NoInternetView]
 * [EmptyContentView]
 * [ErrorView]
 
-## Типы ActionViews
+## [Типы ActionViews](#ActionViewsTypes)
 Все типы ActionViews находятся [тут](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/view/).
 
 ## Базовое поведение ActionViews
