@@ -2,6 +2,8 @@
 Все готовые реализации ActionViews вы можете посмотреть [тут](https://github.com/tanchuev/ActionViews-ViewModel/tree/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget).  
 Ниже приводятся инструкции по использованию готовых реализаций ActionViews
 
+**Добавить разделение по базовым типам ActionsView**
+
 ### ProgressBar
 **Код**: [widget.ProgressBar](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ProgressBar.kt)  
 **Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
@@ -21,7 +23,7 @@
 **Атрибуты View**:
 * Установить цвет progress bar - `app:progressColor="@color/black"`
 
-## SwipeRefreshLayout
+### SwipeRefreshLayout
 **Код**: [widget.SwipeRefreshLayout](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SwipeRefreshLayout.kt)  
 **Родитель**: [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**: Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
