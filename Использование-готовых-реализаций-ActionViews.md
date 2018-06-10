@@ -1,9 +1,9 @@
 ## Использование
-Все готовые реализации ActionViews вы можете посмотреть [тут](ссылка).  
+Все готовые реализации ActionViews вы можете посмотреть [тут](https://github.com/tanchuev/ActionViews-ViewModel/tree/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget).  
 Ниже приводятся инструкции по использованию готовых реализаций ActionViews
 
 ### EmptyContentView
-**Код**: [widget.EmptyContentView](вставить ссылку реализацию класса)  
+**Код**: [widget.EmptyContentView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/EmptyContentView.kt)  
 **Родитель**: [view.EmptyContentView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**:  
 ![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
@@ -29,7 +29,7 @@
 `emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
 
 ### NoInternetView
-**Код**: [widget.NoInternetView](вставить ссылку реализацию класса)  
+**Код**: [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
 **Родитель**: [view.NoInternetView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**:  
 ![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
@@ -57,10 +57,10 @@
 
 ### SimplePlaceholderView
 **Описание**: Аналог и родитель EmptyContentView и NoInternetView.  
-**Код**: [widget.NoInternetView](вставить ссылку на реализацию класса)  
+**Код**: [widget.SimplePlaceholderView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SimplePlaceholderView.kt)  
 
 ### ProgressBar
-**Код**: [widget.ProgressBar](вставить ссылку на реализацию класса)  
+**Код**: [widget.ProgressBar](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ProgressBar.kt)  
 **Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**: Также, как и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
 **Добавление в layout**:
@@ -79,7 +79,7 @@
 * Установить цвет progress bar - `app:progressColor="@color/black"`
 
 ## SwipeRefreshLayout
-**Код**: [widget.SwipeRefreshLayout](вставить ссылку на реализацию класса)  
+**Код**: [widget.SwipeRefreshLayout](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SwipeRefreshLayout.kt)  
 **Родитель**: [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**: Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
 **Добавление в layout**:
@@ -95,7 +95,7 @@
 * По факту является и ContentView и LoadingView одновременно  
 
 ### ToastView
-**Код**: [widget.ToastView](вставить ссылку на реализацию класса)  
+**Код**: [widget.ToastView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ToastView.kt)  
 **Родитель**: [view.ErrorView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**:  
 ![ToastView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/toast.png)    
