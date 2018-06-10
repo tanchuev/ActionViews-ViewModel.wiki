@@ -1,29 +1,99 @@
-Все готовые реализации ActionViews вы можете посмотреть [тут](ссылка).
-
 ## Использование
+Все готовые реализации ActionViews вы можете посмотреть [тут](ссылка).  
 Ниже приводятся инструкции по использованию готовых реализаций ActionViews
+
 ### EmptyContentView
-**Родитель**: EmptyContentView
-**Как выглядит**: **вставить картинку. картинка хранится в этом же репозитории, но не в библиотеке**
+**Код**: [widget.EmptyContentView](вставить ссылку реализацию класса)  
+**Родитель**: [view.EmptyContentView](вставить ссылку на доку с Базовыми типами ActionViews)  
+**Как выглядит**: ![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
 **Добавление в layout**:
-* ```sh
-пример кода
+```
+<com.tanchuev.actionviews.viewmodel.widget.EmptyContentView
+    android:id="@+id/emptyContentView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:visibility="gone"
+    app:buttonText="@string/tryAgain"
+    app:icon="@drawable/ic_empty_content"
+    app:text="@string/errorEmptyContent" />
 ```
 **Атрибуты View**:
-* `app:buttonText="@string/yourButtonText"`
-* `app:icon="@drawable/ic_no_internet"`
-* `app:text="@string/errorNoInternet"`
+* Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
+* Установить иконку - `app:icon="@drawable/ic_no_internet"`
+* Установить текст - `app:text="@string/errorNoInternet"`
 **Особенности**:
 * setButtonClickListener - можно установить действие по нажатию на кнопку:  
-`пример кода`
+`emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
 
-## NoInternetView
-Родитель: NoInternetView
-## ProgressBar
-Родитель: LoadingView
-## SimplePlaceholderView
-Родитель: EmptyContentView
-## SwipeRefreshLayout
-Родитель: EmptyContentView
-## ToastView
-Родитель: EmptyContentView
+### NoInternetView
+**Код**: [widget.NoInternetView](вставить ссылку реализацию класса)  
+**Родитель**: [view.NoInternetView](вставить ссылку на доку с Базовыми типами ActionViews)  
+**Как выглядит**: ![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
+**Добавление в layout**:
+```
+<com.tanchuev.actionviews.viewmodel.widget.NoInternetView
+    android:id="@+id/noInternetView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="@color/white"
+    android:gravity="center"
+    android:visibility="gone"
+    app:buttonText="@string/tryAgain"
+    app:icon="@drawable/ic_no_internet"
+    app:text="@string/errorNoInternet" />
+```
+**Атрибуты View**:
+* Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
+* Установить иконку - `app:icon="@drawable/ic_no_internet"`
+* Установить текст - `app:text="@string/errorNoInternet"`
+**Особенности**:
+* setButtonClickListener - можно установить действие по нажатию на кнопку:  
+`noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
+
+### SimplePlaceholderView
+**Описание**: Аналог и родитель EmptyContentView и NoInternetView.  
+**Код**: [widget.NoInternetView](вставить ссылку на реализацию класса)  
+
+### ProgressBar
+**Код**: [widget.ProgressBar](вставить ссылку на реализацию класса)  
+**Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)
+**Как выглядит**: Также, как и android.widget.ProgressBar
+**Добавление в layout**:
+```
+<com.tanchuev.actionviews.viewmodel.widget.ProgressBar
+        android:id="@+id/loadingView"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="gone"
+        app:progressColor="@color/black"
+        tools:visibility="visible" />
+```
+**Атрибуты View**:
+* Установить цвет progress bar - `app:progressColor="@color/black"`
+
+## SwipeRefreshLayout**Код**: [widget.ProgressBar](вставить ссылку на реализацию класса)  
+**Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)
+**Как выглядит**: Также, как и android.widget.ProgressBar
+**Добавление в layout**:
+```
+<com.tanchuev.actionviews.viewmodel.widget.ProgressBar
+        android:id="@+id/loadingView"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="gone"
+        app:progressColor="@color/black"
+        tools:visibility="visible" />
+```
+**Атрибуты View**:
+* Установить цвет progress bar - `app:progressColor="@color/black"`
+### ToastView
+
+## Создание своей реализации ActionView
+**Вставить ссылку**
