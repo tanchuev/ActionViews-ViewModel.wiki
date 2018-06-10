@@ -1,6 +1,7 @@
 Все базовые ActionViews находятся [тут](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/view/)
 
 ### ContentView
+**Строго заданный id**: contentView  
 **Описание**:
 * **ContentView** - условное обозначение любой [android.view.View](https://developer.android.com/reference/android/view/View), в которой отображаются данные. Это может быть:
   * `RecyclerView`
