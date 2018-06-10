@@ -5,7 +5,8 @@
 ### EmptyContentView
 **Код**: [widget.EmptyContentView](вставить ссылку реализацию класса)  
 **Родитель**: [view.EmptyContentView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**: ![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
+**Как выглядит**:  
+![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
 **Добавление в layout**:
 ```
 <com.tanchuev.actionviews.viewmodel.widget.EmptyContentView
@@ -30,7 +31,8 @@
 ### NoInternetView
 **Код**: [widget.NoInternetView](вставить ссылку реализацию класса)  
 **Родитель**: [view.NoInternetView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**: ![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
+**Как выглядит**:  
+![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
 **Добавление в layout**:
 ```
 <com.tanchuev.actionviews.viewmodel.widget.NoInternetView
@@ -95,7 +97,8 @@
 ### ToastView
 **Код**: [widget.ToastView](вставить ссылку на реализацию класса)  
 **Родитель**: [view.ErrorView](вставить ссылку на доку с Базовыми типами ActionViews)
-**Как выглядит**: ![ToastView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/toast.png)  
+**Как выглядит**:  
+![ToastView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/toast.png)  
 **Добавление в layout**: не требуется
 **Особенности**:
 * При использовании ActionsActivity/ActionsFragment является реализацией view.ErrorView по умолчанию  
