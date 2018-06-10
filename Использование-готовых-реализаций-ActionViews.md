@@ -5,12 +5,11 @@
 **Добавить разделение по базовым типам ActionsView**  
 **Добавить содержание как [тут](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-ActionViews)**
 
-
 ### ProgressBar
-**Код**: [widget.ProgressBar](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ProgressBar.kt)  
-**Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**: Также, как и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
-**Добавление в layout**:
+* **Код:** [widget.ProgressBar](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ProgressBar.kt)  
+* **Родитель:** [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Как выглядит:** Также, как и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
+* **Добавление в layout:**
 ```xml
 <com.tanchuev.actionviews.viewmodel.widget.ProgressBar
         android:id="@+id/loadingView"
@@ -22,16 +21,16 @@
         app:progressColor="@color/black"
         tools:visibility="visible" />
 ```
-**Атрибуты View**:
-* Установить цвет progress bar - `app:progressColor="@color/black"`
+* **Атрибуты View:**
+  * Установить цвет progress bar - `app:progressColor="@color/black"`
 
 ### SwipeRefreshLayout
-**Код**: [widget.SwipeRefreshLayout](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SwipeRefreshLayout.kt)  
-**Родитель**: [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**: Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
-**Добавление в layout**:  
-**Особенности**:
-* Обязан содержать внутри себя другие ActionViews:
+* **Код:** [widget.SwipeRefreshLayout](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SwipeRefreshLayout.kt)  
+* **Родитель:** [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Как выглядит:** Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
+* **Добавление в layout:**  
+* **Особенности:**
+  * Обязан содержать внутри себя другие ActionViews:
 ```xml
 <com.tanchuev.actionviews.viewmodel.widget.SwipeRefreshLayout
         android:id="@+id/loadingView"
@@ -46,11 +45,11 @@
 ```
 
 ### NoInternetView
-**Код**: [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
-**Родитель**: [view.NoInternetView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**:  
+* **Код:** [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
+* **Родитель:** [view.NoInternetView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Как выглядит:**  
 ![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
-**Добавление в layout**:
+* **Добавление в layout:**
 ```xml
 <com.tanchuev.actionviews.viewmodel.widget.NoInternetView
     android:id="@+id/noInternetView"
@@ -64,20 +63,20 @@
     app:icon="@drawable/ic_no_internet"
     app:text="@string/errorNoInternet" />
 ```
-**Атрибуты View**:
-* Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
-* Установить иконку - `app:icon="@drawable/ic_no_internet"`
-* Установить текст - `app:text="@string/errorNoInternet"`  
-**Особенности**:
-* setButtonClickListener - можно установить действие по нажатию на кнопку:  
+* **Атрибуты View:**
+  * Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
+  * Установить иконку - `app:icon="@drawable/ic_no_internet"`
+  * Установить текст - `app:text="@string/errorNoInternet"`  
+* **Особенности:**
+  * setButtonClickListener - можно установить действие по нажатию на кнопку:  
 `noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
 
 ### EmptyContentView
-**Код**: [widget.EmptyContentView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/EmptyContentView.kt)  
-**Родитель**: [view.EmptyContentView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**:  
+* **Код:** [widget.EmptyContentView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/EmptyContentView.kt)  
+* **Родитель:** [view.EmptyContentView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Как выглядит:**  
 ![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
-**Добавление в layout**:
+* **Добавление в layout:**
 ```xml
 <com.tanchuev.actionviews.viewmodel.widget.EmptyContentView
     android:id="@+id/emptyContentView"
@@ -90,26 +89,26 @@
     app:icon="@drawable/ic_empty_content"
     app:text="@string/errorEmptyContent" />
 ```
-**Атрибуты View**:
-* Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
-* Установить иконку - `app:icon="@drawable/ic_no_internet"`
-* Установить текст - `app:text="@string/errorNoInternet"`  
-**Особенности**:
-* setButtonClickListener - можно установить действие по нажатию на кнопку:  
+* **Атрибуты View:**
+  * Установить текст для кнопки - `app:buttonText="@string/yourButtonText"`
+  * Установить иконку - `app:icon="@drawable/ic_no_internet"`
+  * Установить текст - `app:text="@string/errorNoInternet"`  
+* **Особенности:**
+  * setButtonClickListener - можно установить действие по нажатию на кнопку:  
 `emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
 
 ### SimplePlaceholderView
-**Описание**: Аналог и родитель EmptyContentView и NoInternetView.  
-**Код**: [widget.SimplePlaceholderView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SimplePlaceholderView.kt)  
+* **Описание:** Аналог и родитель EmptyContentView и NoInternetView.  
+* **Код:** [widget.SimplePlaceholderView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/SimplePlaceholderView.kt)  
 
 ### ToastView
-**Код**: [widget.ToastView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ToastView.kt)  
-**Родитель**: [view.ErrorView](вставить ссылку на доку с Базовыми типами ActionViews)  
-**Как выглядит**:  
+* **Код:** [widget.ToastView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ToastView.kt)  
+* **Родитель:** [view.ErrorView](вставить ссылку на доку с Базовыми типами ActionViews)  
+* **Как выглядит:**  
 ![ToastView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/toast.png)    
-**Добавление в layout**: не требуется  
-**Особенности**:
-* При использовании ActionsActivity/ActionsFragment является реализацией view.ErrorView по умолчанию  
+* **Добавление в layout:** не требуется  
+* **Особенности:**
+  * При использовании ActionsActivity/ActionsFragment является реализацией view.ErrorView по умолчанию  
 
 ## Создание своей реализации ActionView
 **Вставить ссылку**
