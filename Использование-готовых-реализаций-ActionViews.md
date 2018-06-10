@@ -8,7 +8,7 @@
 **Как выглядит**:  
 ![EmptyContentView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/empty_content.png)  
 **Добавление в layout**:
-```
+```xml
 <com.tanchuev.actionviews.viewmodel.widget.EmptyContentView
     android:id="@+id/emptyContentView"
     android:layout_width="match_parent"
@@ -26,7 +26,9 @@
 * Установить текст - `app:text="@string/errorNoInternet"`  
 **Особенности**:
 * setButtonClickListener - можно установить действие по нажатию на кнопку:  
-`emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
+```kotlin
+emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })
+```
 
 ### NoInternetView
 **Код**: [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
@@ -34,7 +36,7 @@
 **Как выглядит**:  
 ![NoInternetView](https://raw.githubusercontent.com/tanchuev/ActionViews-ViewModel/master/images/no_internet.png)  
 **Добавление в layout**:
-```
+```xml
 <com.tanchuev.actionviews.viewmodel.widget.NoInternetView
     android:id="@+id/noInternetView"
     android:layout_width="match_parent"
@@ -53,7 +55,9 @@
 * Установить текст - `app:text="@string/errorNoInternet"`  
 **Особенности**:
 * setButtonClickListener - можно установить действие по нажатию на кнопку:  
-`noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
+```kotlin
+noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })
+```
 
 ### SimplePlaceholderView
 **Описание**: Аналог и родитель EmptyContentView и NoInternetView.  
@@ -64,7 +68,7 @@
 **Родитель**: [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**: Также, как и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
 **Добавление в layout**:
-```
+```xml
 <com.tanchuev.actionviews.viewmodel.widget.ProgressBar
         android:id="@+id/loadingView"
         style="?android:attr/progressBarStyleHorizontal"
@@ -83,7 +87,7 @@
 **Родитель**: [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout) и [view.LoadingView](вставить ссылку на доку с Базовыми типами ActionViews)  
 **Как выглядит**: Также, как и [android.support.v4.widget.SwipeRefreshLayout](https://developer.android.com/reference/android/support/v4/widget/SwipeRefreshLayout)  
 **Добавление в layout**:
-```
+```xml
 <com.tanchuev.actionviews.viewmodel.widget.SwipeRefreshLayout
         android:id="@+id/loadingView"
         android:layout_width="match_parent"
