@@ -26,9 +26,7 @@
 * Установить текст - `app:text="@string/errorNoInternet"`  
 **Особенности**:
 * setButtonClickListener - можно установить действие по нажатию на кнопку:  
-```kotlin
-emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })
-```
+`emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
 
 ### NoInternetView
 **Код**: [widget.NoInternetView](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/NoInternetView.kt)  
@@ -55,9 +53,7 @@ emptyContentActionView!!.setButtonClickListener(View.OnClickListener { /*your co
 * Установить текст - `app:text="@string/errorNoInternet"`  
 **Особенности**:
 * setButtonClickListener - можно установить действие по нажатию на кнопку:  
-```kotlin
-noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })
-```
+`noInternetActionView!!.setButtonClickListener(View.OnClickListener { /*your code*/ })`
 
 ### SimplePlaceholderView
 **Описание**: Аналог и родитель EmptyContentView и NoInternetView.  
