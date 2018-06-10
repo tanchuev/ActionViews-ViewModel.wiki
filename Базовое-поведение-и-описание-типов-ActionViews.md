@@ -61,7 +61,7 @@
     <!-- also you can add some views outside ContentView -->
 </FrameLayout>
 ```
-Исключение составляет [SwipeRefreshLayout].
+Исключение составляет [SwipeRefreshLayout].  
   * ContentView может содержать внутри себя другие ActionViews только в том случае, если она с ними не взаимодействует. Но при этом с этими ActionViews должна взаимодействовать какая-то другая ContentView. Подробнее об этом [тут](ссылка на гайд с описанием того, как использовать несколько разных ActionViews одинакового типа на одном экране).
 
 ## LoadingView
