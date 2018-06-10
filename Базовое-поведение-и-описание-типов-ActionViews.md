@@ -143,7 +143,7 @@ setVisibility(View.GONE, this as View)
 * **Строго заданный id:** `emptyContentView`  
 * **Описание:** Используется для отображения отсутствия данных  
 * **Код:** [EmptyContentView]  
-* **Отображается когда:** Произошла ошибка: NoSuchElementException::class и когда в потоке был пустой объект или пустой List/Map  
+* **Отображается когда:** Произошла ошибка: `NoSuchElementException::class` и когда в потоке был пустой объект или пустой List/Map  
 * **Скрывается когда:** Rx-поток начал свою работу  
 * **Когда EmptyContentView отображается, то происходит следующее:**  
 ```kotlin 
