@@ -83,7 +83,9 @@ class DataViewModel constructor(val dataRepository: DataRepository, lifecycle: L
     }
 }
 ```
-```kotlin
+
 in Activity/Fragment
+```kotlin
+
 dataViewModel.likeVisibility.observe(this, Observer { likeLoadingView.setVisibility(it, **likeButton**) })
 ```
