@@ -89,3 +89,5 @@ in Activity/Fragment
 
 dataViewModel.likeVisibility.observe(this, Observer { likeLoadingView.setVisibility(it, **likeButton**) })
 ```
+
+[Кастомное поведение](https://github.com/tanchuev/ActionViews-ViewModel/wiki/%D0%9A%D0%B0%D1%81%D1%82%D0%BE%D0%BC%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5) может быть использовано вместе с несколькими ActionView одинакового типа на одном экране
