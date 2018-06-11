@@ -56,6 +56,8 @@ layout
     </FrameLayout>
 </FrameLayout>
 ```
+
+ViewModel
 ```kotlin
 class DataViewModel constructor(val dataRepository: DataRepository, lifecycle: Lifecycle) : BaseViewModel(lifecycle) {
     val data = MutableLiveData<List<Data>>()
@@ -80,7 +82,8 @@ class DataViewModel constructor(val dataRepository: DataRepository, lifecycle: L
                 })
     }
 }
-
-//in Activity/Fragment
+```
+```kotlin
+in Activity/Fragment
 dataViewModel.likeVisibility.observe(this, Observer { likeLoadingView.setVisibility(it, **likeButton**) })
 ```
