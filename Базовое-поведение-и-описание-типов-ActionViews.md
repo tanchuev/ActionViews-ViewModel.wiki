@@ -66,8 +66,8 @@
 
 ## LoadingView
 * **Строго заданный id:** `loadingView`  
-* **Описание:** Используется для отображения загрузки, при этом видимость ContentView не будет изменена
 * **Код:** [LoadingView]   
+* **Описание:** Используется для отображения загрузки, при этом видимость ContentView не будет изменена
 * **Отображается когда:** Rx-поток начал свою работу  
 * **Скрывается когда:** Rx-поток завершил свою работу  
 * **Когда LoadingView отображается, то происходит следующее:**  
@@ -116,8 +116,8 @@ when (this) {
 
 ## NoInternetView
 * **Строго заданный id:** `noInternetView`  
+* **Код:** [NoInternetView]  
 * **Описание:** Используется для отображения отсутствия соединения с сетью  
-* **Код:** [NoInternetView] 
 * **Отображается когда:** Произошла одна из следующих ошибок:  
 `UnknownHostException::class, SocketTimeoutException::class, ConnectException::class`  
 * **Скрывается когда:** Rx-поток начал свою работу  
@@ -141,8 +141,8 @@ setVisibility(View.GONE, this as View)
 
 ## EmptyContentView
 * **Строго заданный id:** `emptyContentView`  
-* **Описание:** Используется для отображения отсутствия данных  
 * **Код:** [EmptyContentView]  
+* **Описание:** Используется для отображения отсутствия данных  
 * **Отображается когда:** Произошла ошибка: `NoSuchElementException::class` и когда в потоке был пустой объект или пустой List/Map  
 * **Скрывается когда:** Rx-поток начал свою работу  
 * **Когда EmptyContentView отображается, то происходит следующее:**  
@@ -166,9 +166,9 @@ setVisibility(View.VISIBLE, contentView)
   * [EmptyContentView](https://github.com/tanchuev/ActionViews-ViewModel/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D1%85-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B9-ActionViews#emptycontentview)
 
 ## ErrorView
-* **Строго заданный id:** отсутствует, так как ErrorView не добавляется в layout   
-* **Описание:** Используется для отображения ошибок, которые не были отображены в NoInternetView или EmptyContentView. Если в NoInternetView или EmptyContentView была отображена ошибка, то в ErrorView она отображена не будет.  
+* **Строго заданный id:** отсутствует, так как ErrorView не добавляется в layout  
 * **Код:** [ErrorView]  
+* **Описание:** Используется для отображения ошибок, которые не были отображены в NoInternetView или EmptyContentView. Если в NoInternetView или EmptyContentView была отображена ошибка, то в ErrorView она отображена не будет.  
 * **Отображается когда:** Произошла любая ошибка, которая не была отображена в NoInternetView или EmptyContentView. Если в NoInternetView или EmptyContentView была отображена ошибка, то в ErrorView она отображена не будет.  
 * **Скрывается когда:** Никогда. Ответственность за скрытие ErrorView на себя берет реализация ErrorView.  
 * **Когда ErrorView отображается, то вызывается метод:**  
