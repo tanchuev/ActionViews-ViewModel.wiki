@@ -7,7 +7,7 @@
 
 ### ProgressBar
 * **Код:** [widget.ProgressBar](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/widget/ProgressBar.kt)  
-* **Родитель:** [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar) и [view.TopLoadingView](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-ActionViews#toploadingview)  
+* **Родитель:** [view.TopLoadingView](%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-ActionViews#toploadingview) и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
 * **Как выглядит:** Также, как и [android.widget.ProgressBar](https://developer.android.com/reference/android/widget/ProgressBar)  
 * **Добавление в layout:**
 ```xml
