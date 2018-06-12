@@ -172,7 +172,7 @@ setVisibility(View.VISIBLE, contentView)
 * **Отображается когда:** Произошла любая ошибка, которая не была отображена в NoInternetView или EmptyContentView. Если в NoInternetView или EmptyContentView была отображена ошибка, то в ErrorView она отображена не будет.  
 * **Скрывается когда:** Никогда. Ответственность за скрытие ErrorView на себя берет реализация ErrorView.  
 * **Когда ErrorView отображается, то вызывается метод:**  
-`fun showError(error: Throwable)` или реализация метода `fun showError(@StringRes errorMessageId: Int? = null, errorMessage: String? = null)`   
+`fun showError(error: Throwable)` или реализация метода `fun showError(@StringRes errorMessageId: Int)` или реализация метода `fun showError(errorMessage: String)`  
 * **Когда ErrorView скрывается, то происходит следующее:** Ничего. Ответственность за скрытие ErrorView на себя берет реализация ErrorView.
 * **Готовые реализации:**
   * [ToastView](https://github.com/tanchuev/ActionViews-ViewModel/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D1%85-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B9-ActionViews#toastview)
