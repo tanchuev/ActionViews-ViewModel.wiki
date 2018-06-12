@@ -15,7 +15,7 @@
     app:text="@string/errorNoInternet" />
 ```
 
-В layout-файле экрана просто добавляете следующий код:
+И В layout-файлах экранов просто добавляете следующий код:
 ```xml
 <include layout="@layout/название_вашего_layout_файла" />
 ```
