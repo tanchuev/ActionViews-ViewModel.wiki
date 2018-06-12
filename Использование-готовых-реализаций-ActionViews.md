@@ -111,4 +111,4 @@
   * При использовании ActionsActivity/ActionsFragment является реализацией view.ErrorView по умолчанию  
 
 ## Создание своей реализации ActionView
-**Вставить ссылку**
+[Создание CustomActionView](https://github.com/tanchuev/ActionViews-ViewModel/wiki/%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-CustomActionView)
