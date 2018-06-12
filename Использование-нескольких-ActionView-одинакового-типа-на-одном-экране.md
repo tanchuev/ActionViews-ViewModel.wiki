@@ -1,10 +1,10 @@
 Описать, что если у вас на экране больше одной ActionView одного и того же типа, то:
 Показать с базовым поведением, оставить ссылку на кастомное поведение
 
-Если у вас есть необходимость в использовании нескольких ActionView одинакового типа в одном layout, то вы можете добавить переменную LiveData в вашу реализацию ActionViewModel, передать эту переменную в метод `.withActionsView` и подписать ваше ActionView на эту переменную LiveData. 
+Если у вас есть необходимость в использовании нескольких ActionView одинакового типа в одном layout, то вы можете добавить переменную LiveData в вашу реализацию ActionViewModel. В эту переменную будут передаваться события о том, что нужно изменить  передать эту переменную в метод `.withActionsView` и подписать ваше ActionView на эту переменную LiveData. 
 
 Например, у нас в layout у нас есть 2 LoadingView и мы хотим отображать одну loadingView, когда загружаются данные, а другую, когда мы ставим лайк:  
-layout
+layout:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -57,7 +57,7 @@ layout
 </FrameLayout>
 ```
 
-ViewModel
+ViewModel:
 ```kotlin
 class DataViewModel constructor(val dataRepository: DataRepository, lifecycle: Lifecycle) : BaseViewModel(lifecycle) {
     val data = MutableLiveData<List<Data>>()
@@ -84,10 +84,10 @@ class DataViewModel constructor(val dataRepository: DataRepository, lifecycle: L
 }
 ```
 
-in Activity/Fragment
+В Activity/Fragment подписаться на событие:
 ```kotlin
-
-dataViewModel.likeVisibility.observe(this, Observer { likeLoadingView.setVisibility(it, **likeButton**) })
+//не забудьте второй переменной передать contentView. В нашем случае это likeButton
+dataViewModel.likeVisibility.observe(this, Observer { likeLoadingView.setVisibility(it, likeButton) })
 ```
 
 [Кастомное поведение](https://github.com/tanchuev/ActionViews-ViewModel/wiki/%D0%9A%D0%B0%D1%81%D1%82%D0%BE%D0%BC%D0%BD%D0%BE%D0%B5-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5) может быть использовано вместе с несколькими ActionView одинакового типа на одном экране
