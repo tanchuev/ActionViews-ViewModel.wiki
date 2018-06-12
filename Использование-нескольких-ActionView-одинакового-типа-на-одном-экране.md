@@ -1,7 +1,7 @@
 Если у вас есть необходимость в использовании нескольких ActionView одинакового типа в одном layout, то вы можете добавить переменную LiveData в вашу реализацию ActionViewModel. В эту переменную будут передаваться события о том, что нужно изменить  передать эту переменную в метод `.withActionsView` и подписать ваше ActionView на эту переменную LiveData. 
 
 Например, у нас в layout у нас есть 2 LoadingView и мы хотим отображать одну loadingView, когда загружаются данные, а другую, когда мы ставим лайк:  
-layout:
+* layout:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -54,7 +54,7 @@ layout:
 </FrameLayout>
 ```
 
-ViewModel:
+* ViewModel:
 ```kotlin
 class DataViewModel constructor(val dataRepository: DataRepository, lifecycle: Lifecycle) : BaseViewModel(lifecycle) {
     val data = MutableLiveData<List<Data>>()
@@ -81,7 +81,7 @@ class DataViewModel constructor(val dataRepository: DataRepository, lifecycle: L
 }
 ```
 
-В Activity/Fragment подписаться на событие:
+* В Activity/Fragment подписаться на событие:
 ```kotlin
 //не забудьте второй переменной передать contentView. В нашем случае это likeButton
 dataViewModel.likeVisibility.observe(this, Observer { likeLoadingView.setVisibility(it, likeButton) })
