@@ -13,7 +13,7 @@
 Все типы ActionViews находятся [тут](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/view/).
 
 ## Базовое поведение ActionViews
-**Базовое поведение** - это логики скрытия и показа ActionView в строго заданные моменты.
+**Базовое поведение** или **Стандартное поведение** - это логики скрытия и показа ActionView в строго заданные моменты.
 Реализацию логик скрытия и показа ActionViews можно посмотреть тут:  
 [ActionViewsExtensions](https://github.com/tanchuev/ActionViews-ViewModel/blob/master/actionviews/src/main/java/com/tanchuev/actionviews/viewmodel/utils/ActionViewsExtensions.kt)
 
